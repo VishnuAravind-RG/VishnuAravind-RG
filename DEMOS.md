@@ -25,3 +25,16 @@ Expected summaries are `Leaf union 22705 pixels` and `Traffic-aware route saves 
 
 </details>
 
+
+### Where do the 101 units come from?
+
+From this profile checkout, run these commands with Python 3.10+ and its standard library.
+
+```sh
+python check_demo.py breakdown race-42.json
+python -m unittest test_check_demo
+```
+
+The [seed 42 trace](race-42.json) comes from the fleet routing revision above. Each move adds 100 plus the destination delay. The starting cell costs zero. The last column subtracts the traffic-aware total from the fewest-moves total. It reads **0, 80, 108, 101, 101**. Both routes pay the same final delay.
+
+Replace the filename with your own seed 42 export to compare. The checker regenerates each free cell's delay in row order and stops on inconsistent moves, even when two errors cancel out. If a delay differs, check the seed and grid against the linked revision.

@@ -1,0 +1,105 @@
+{
+  "seed": 42,
+  "grid": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "user": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "traffic": 81,
+      "total": 0
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "traffic": 94,
+      "total": 194
+    },
+    {
+      "cell": [
+        2,
+        0
+      ],
+      "traffic": 31,
+      "total": 325
+    },
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "traffic": 28,
+      "total": 453
+    },
+    {
+      "cell": [
+        2,
+        2
+      ],
+      "traffic": 17,
+      "total": 570
+    }
+  ],
+  "adversary": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "traffic": 81,
+      "total": 0
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "traffic": 14,
+      "total": 114
+    },
+    {
+      "cell": [
+        0,
+        2
+      ],
+      "traffic": 3,
+      "total": 217
+    },
+    {
+      "cell": [
+        1,
+        2
+      ],
+      "traffic": 35,
+      "total": 352
+    },
+    {
+      "cell": [
+        2,
+        2
+      ],
+      "traffic": 17,
+      "total": 469
+    }
+  ],
+  "winner": "ADVERSARY"
+}
